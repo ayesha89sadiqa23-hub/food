@@ -1,0 +1,920 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terra &amp; Ember — Ethical Food Collective</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ee1cbf0ed0d63638===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D9A05B',
+        'on-accent': '#1A1205',
+        'success': '#A4D484',
+        'on-success': '#143800',
+        'warning': '#E9C46A',
+        'on-warning': '#1E1805',
+        'light-primary': '#3D6624',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#55803A',
+        'light-on-primary-container': '#F8FFED',
+        'light-secondary': '#516444',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D1E6BF',
+        'light-on-secondary-container': '#24351A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F9FAF1',
+        'light-on-background': '#1A1C17',
+        'light-surface': '#F9FAF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4EB',
+        'light-surface-container': '#EDEFE5',
+        'light-surface-container-high': '#E8E9E0',
+        'light-surface-container-highest': '#E2E3DA',
+        'light-on-surface': '#1A1C17',
+        'light-on-surface-variant': '#43493D',
+        'light-outline': '#73796B',
+        'light-outline-variant': '#C2C9B9',
+        'dark-primary': '#A4D484',
+        'dark-on-primary': '#143800',
+        'dark-primary-container': '#709D54',
+        'dark-on-primary-container': '#102F00',
+        'dark-secondary': '#B8CDA7',
+        'dark-on-secondary': '#24351A',
+        'dark-secondary-container': '#3A4C2F',
+        'dark-on-secondary-container': '#D4E9C2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#11140F',
+        'dark-on-background': '#E2E3DA',
+        'dark-surface': '#11140F',
+        'dark-surface-container-lowest': '#0C0F0A',
+        'dark-surface-container-low': '#1A1C17',
+        'dark-surface-container': '#1E201B',
+        'dark-surface-container-high': '#282B25',
+        'dark-surface-container-highest': '#33362F',
+        'dark-on-surface': '#E2E3DA',
+        'dark-on-surface-variant': '#C2C9B9',
+        'dark-outline': '#8D9384',
+        'dark-outline-variant': '#43493D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Site Header -->
+    <header class="sticky top-0 z-40 bg-dark-surface border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm text-dark-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary rounded">
+          <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">compost</span>
+          <span class="font-headline text-title-lg text-dark-on-surface tracking-tight" data-design-text-token="title-lg">Terra &amp; Ember</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#food-items" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Food Items</a>
+          <a href="#order-payment" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Order &amp; Payment</a>
+          <a href="#customer-service" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Customer Service</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#order-payment" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_basket</span>
+            <span data-design-text-token="label-lg">Basket (<span id="header-basket-count" class="tabular-nums">2</span>)</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="border-b border-dark-outline-variant bg-dark-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 lg:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-dark-surface-container-high text-dark-primary border border-dark-outline-variant font-mono text-label-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+              <span data-design-text-token="label-sm">REGENERATIVE · PLASTIC-FREE</span>
+            </span>
+
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+              Honest pantry staples, harvested with care.
+            </h1>
+
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Small-batch olive oils, heirloom grains, and fair-trade cacao sourced directly from grower cooperatives. Every order ships in returnable glass with transparent farm-gate pricing.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#food-items" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary">
+                <span data-design-text-token="label-lg">Browse Food Items</span>
+              </a>
+
+              <a href="#customer-service" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-highest focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary">
+                <span data-design-text-token="label-lg">Customer Service</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div class="rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1ptopQnV1WylEbRwd3nl2q9JOtZDYggugjlQ2-tPhewXOj5CaabEaLc7muvHXfQmrp0Nri-aokwnpP74vtKZZeN5_TsqseALzjFSmpeL70szRsO3SAdWKZxmUup9H9Spq7hxNzhSXzzNxZuhMOuImnLsBJ9I9eIY_5eAtFAmfVacCdkszERO9wDG-3R6c-WeQ4Ct6FZr4_sFx5kYQsbuj4ZPXgQZT-n50YtE80biKoCa4ln6a" alt="Dark glass bottle of organic olive oil, heirloom grains, raw cacao, and fresh herbs arranged on dark charcoal slate" class="w-full h-72 md:h-96 object-cover" data-stitch-original-src="a90a6edf3ba80ec5===../../images/hero_harvest.jpg">
+              <div class="p-gutter-md md:p-gutter-lg bg-dark-surface-container-low border-t border-dark-outline-variant grid grid-cols-3 gap-gutter-md">
+                <div>
+                  <p class="font-mono text-title-md text-dark-primary tabular-nums" data-design-text-token="title-md">82%</p>
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Direct to growers</p>
+                </div>
+                <div>
+                  <p class="font-mono text-title-md text-accent tabular-nums" data-design-text-token="title-md">0g</p>
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Single-use plastic</p>
+                </div>
+                <div>
+                  <p class="font-mono text-title-md text-dark-on-surface tabular-nums" data-design-text-token="title-md">24/7</p>
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Steward support</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Food Items Catalog Section -->
+      <section id="food-items" class="border-b border-dark-outline-variant bg-dark-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 lg:py-section flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+                Seasonal Food Items
+              </h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                Traceable harvests packed in refillable glass and compostable cellulose. Select items to add to your online order.
+              </p>
+            </div>
+
+            <!-- Category Filter Chips -->
+            <div id="category-filters" role="group" aria-label="Filter food items by category" class="flex flex-wrap items-center gap-gutter-sm">
+              <button data-filter="all" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container border border-dark-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">All Harvests</span>
+              </button>
+              <button data-filter="oils-honey" data-component-id="chip-filter-idle" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high">
+                <span data-design-text-token="label-lg">Oils &amp; Honey</span>
+              </button>
+              <button data-filter="grains-cacao" data-component-id="chip-filter-idle" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high">
+                <span data-design-text-token="label-lg">Grains &amp; Cacao</span>
+              </button>
+              <button data-filter="spices-spreads" data-component-id="chip-filter-idle" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high">
+                <span data-design-text-token="label-lg">Spices &amp; Spreads</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Grid -->
+          <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-stretch gap-gutter-lg">
+
+            <!-- Item 1: Single-Origin Olive Oil -->
+            <article data-category="oils-honey" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDyG1-uh7maJQT5rIJMyDZsrHuTJ9er7L062d9gOlHunEX45E0DuZ-uch74wVyLNsaRsUTEFBBLscDYXN-9147fsETs7mll3MJFieaCq3xnpoFg9Zpy839fLFGOY4rA0XFbg6Gxi_b31_VSog2AETd2yUsqgNvvI2BjLccBU8blN8pNM5La3iRdEd7Ul3V1wbe5jZqfxAQxUjCrY-3wsSC9oroc5zsFLezR7O84izgEtm24qRysIHaZWWQD" alt="Dark amber glass bottle of cold-pressed olive oil beside an olive branch" class="w-full h-52 object-cover" data-stitch-original-src="fbc4521a963d92c7===../../images/product_olive_oil.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Single-Origin Olive Oil</h3>
+                      <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">500ml · Jaen Cooperative, Spain</p>
+                    </div>
+                    <span class="font-mono text-title-md text-accent tabular-nums" data-design-text-token="title-md">$28.00</span>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Early-harvest Picual olives cold-pressed within four hours of picking in refillable dark glass.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">BATCH #OL-408</span>
+                <button type="button" data-add-id="olive-oil" data-add-name="Single-Origin Olive Oil" data-add-price="28.00" data-add-unit="500ml" class="add-to-basket-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary">
+                  <span data-design-text-token="label-lg">Add to Basket</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 2: Fair-Trade Cacao Nibs -->
+            <article data-category="grains-cacao" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDe-5IGPKSOaIC0iaZLJn8kesFssk4CHPt2yQ8g53kPWgScJlGHlnCrZU2R7q9G6DVBm7-urqKPLXFWQfqe1ceHZBhC-6zhAPgq1fKxHiVGIbRlCbmKMJVqTsuVU9Mnl248VccPdKHOpDNJSY3W7DAMnC_vvo9DH2ZVooCLemZEJU8qL8xp7WLMIZW0-n7qVih5LRUL0o4iv91GhftewP3pW_XpvXTj-q45XpXPt4NpuHfVEtm8vA" alt="Fair-trade roasted cacao nibs and cacao pods in a matte black ceramic bowl" class="w-full h-52 object-cover" data-stitch-original-src="cf6468a55fafd0cd===../../images/product_cacao.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Roasted Cacao Nibs</h3>
+                      <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">300g · Esmeraldas, Ecuador</p>
+                    </div>
+                    <span class="font-mono text-title-md text-accent tabular-nums" data-design-text-token="title-md">$16.50</span>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Shade-grown Arriba Nacional cacao roasted over wood embers with notes of dried fig and espresso.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">DIRECT TRADE</span>
+                <button type="button" data-add-id="cacao-nibs" data-add-name="Roasted Cacao Nibs" data-add-price="16.50" data-add-unit="300g" class="add-to-basket-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary">
+                  <span data-design-text-token="label-lg">Add to Basket</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 3: Raw Wildflower Honey -->
+            <article data-category="oils-honey" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDR1UMJICu0g-qRn-dhqK6THBYb8raaCxoRbCqwcflHTud-5aghNKcPw5uPRIUpdiD9lW6gBmM5KnRtENCwJ-V_cwmH8JJR-I54o6gOhmdqaRr-vomcyBnsiGsQUknGADeXUTK8OnVEVtF6AG5oM34AFQ98jxGo5WJ9Va_58in_26t6RCKm0yMpfo9Jw149PLls2nkxOoBnYX3rSPXZBRtWBB7YY8ouLzrIBhK3bhjUkBCaxGzwtA" alt="Raw wildflower honey in a glass jar with golden honeycomb on dark slate" class="w-full h-52 object-cover" data-stitch-original-src="1b37df623df6d401===../../images/product_honey.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Raw Wildflower Honey</h3>
+                      <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">400g · Alpine Meadow Apiary</p>
+                    </div>
+                    <span class="font-mono text-title-md text-accent tabular-nums" data-design-text-token="title-md">$22.00</span>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Unfiltered, cold-extracted highland honey from pesticide-free pollinator sanctuaries.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">BEE-FIRST APIARY</span>
+                <button type="button" data-add-id="wildflower-honey" data-add-name="Raw Wildflower Honey" data-add-price="22.00" data-add-unit="400g" class="add-to-basket-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary">
+                  <span data-design-text-token="label-lg">Add to Basket</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 4: Heirloom Red Quinoa & Farro -->
+            <article data-category="grains-cacao" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVQD9jp2uNLXWEqqAdK__u0aEoPfwMpnkoAfwzHrPEBd4ak9uYTKM11zPxwyO3wugWQkDQACHGYilVzafbej1ag6nTbBgwKFjmsYyFJAE_V5LIcQRwwyfPbLqo4YdrP3yBuUbYT8hq-PgUsixa70PRWWK4_34dEAKHR9VKKqko6Eo5xjGW73vM_u1bccWLXvPTifsbk44tmE6rx2UJp2HGJq5gibPhLPBWS97gEjmtdyFVe4wAgTPy" alt="Heirloom red quinoa and farro grains in a woven linen pouch on dark wood" class="w-full h-52 object-cover" data-stitch-original-src="4668b4ab89c7913b===../../images/product_grains.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Heirloom Quinoa &amp; Farro</h3>
+                      <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">750g · Sacred Valley &amp; Umbria</p>
+                    </div>
+                    <span class="font-mono text-title-md text-accent tabular-nums" data-design-text-token="title-md">$14.00</span>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Rain-fed ancient grains grown in rotational soil-restoring plots, packed in compostable linen paper.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">RAIN-FED HARVEST</span>
+                <button type="button" data-add-id="heirloom-grains" data-add-name="Heirloom Quinoa &amp; Farro" data-add-price="14.00" data-add-unit="750g" class="add-to-basket-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary">
+                  <span data-design-text-token="label-lg">Add to Basket</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 5: Smoked Harvest Spice Trio -->
+            <article data-category="spices-spreads" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYcrXrzZQagYLR9BEbvMib4PWtSf1oYU7zkNlydRhLb0eDnvl5njvKKrAOkzNHuZCEduyImHPGnVHGRjvsD1gS3aIvjPgYqbiY2vuPx2rjkTYqwbkpR7cWv7CllqEHyjj1VjLObVDBpuCRtepL_sbv-pg_t446Du4LVyvcZyxZhqBpq2plrC3HIRJHFnUwMxvdJ30aqfGqe-08vPjGXFZXiZ-ssc_qpbrf59_HimJ67ps7jQzIkZI" alt="Smoked paprika, whole cardamom pods, and star anise in dark stoneware bowls" class="w-full h-52 object-cover" data-stitch-original-src="f713fc60c0b67747===../../images/product_spices.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Ember Spice Trio</h3>
+                      <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">3 × 65g · La Vera &amp; Idukki</p>
+                    </div>
+                    <span class="font-mono text-title-md text-accent tabular-nums" data-design-text-token="title-md">$24.50</span>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Oak-smoked paprika, sun-cured green cardamom, and whole star anise sealed in UV-shielded jars.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">SINGLE HARVEST</span>
+                <button type="button" data-add-id="spice-trio" data-add-name="Ember Spice Trio" data-add-price="24.50" data-add-unit="3 × 65g" class="add-to-basket-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary">
+                  <span data-design-text-token="label-lg">Add to Basket</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 6: Stone-Ground Black Tahini -->
+            <article data-category="spices-spreads" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAqmha80WpEBT8fFMkRXUNFWzn-486N0h5wi2bE2_DbbvICNJxp4DvDTq3m5Ej1Hxwa2EiPPwYvKDkO2x5indx4P6THrOW2VIQmE0bZIaMKzz-hG7wbclAm9jtWUh8qBGZjvmYoVORuYBpnVaEQ4_urnvY3Y2zOGvGTtBHeQRU55BcD5QH3gmUoCpLbiXElJ6GMfkcmVHoqjpqJ3kgypVHlHtiMeLqcLSNnHB9gS6FgDQzSridanDU" alt="Stone-ground sesame tahini in a glass jar with toasted sesame seeds on dark stone" class="w-full h-52 object-cover" data-stitch-original-src="f90d1b4fb5478078===../../images/product_tahini.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Stone-Ground Tahini</h3>
+                      <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">340g · Humera Sesame</p>
+                    </div>
+                    <span class="font-mono text-title-md text-accent tabular-nums" data-design-text-token="title-md">$15.00</span>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Slowly milled heirloom sesame seeds with zero added oils, emulsifiers, or refined salt.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">STONE MILLED</span>
+                <button type="button" data-add-id="stone-tahini" data-add-name="Stone-Ground Tahini" data-add-price="15.00" data-add-unit="340g" class="add-to-basket-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary">
+                  <span data-design-text-token="label-lg">Add to Basket</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Online Order & Payment Details Section -->
+      <section id="order-payment" class="border-b border-dark-outline-variant bg-dark-surface-container-lowest">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 lg:py-section flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              Online Order &amp; Payment Details
+            </h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Review your basket, choose carbon-neutral delivery, and complete payment with encrypted checkout.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Left Column: Delivery & Payment Form -->
+            <form id="checkout-form" class="lg:col-span-7 bg-dark-surface-container-low border border-dark-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-xl">
+
+              <!-- Step 1: Delivery Method -->
+              <div class="flex flex-col gap-gutter-md">
+                <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">1. Ethical Delivery Method</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <button type="button" data-delivery="courier" data-delivery-cost="4.50" data-component-id="card-interactive-active" data-component-type="card" data-component-variant="interactive" class="delivery-option text-left bg-dark-surface-container-high border border-dark-primary rounded-md p-gutter-md flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Carbon-Neutral Courier</span>
+                      <span class="font-mono text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">$4.50</span>
+                    </div>
+                    <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">2–3 days · Compostable insulated liners</span>
+                  </button>
+
+                  <button type="button" data-delivery="bike" data-delivery-cost="0.00" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="delivery-option text-left bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Zero-Emission Local Bike</span>
+                      <span class="font-mono text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">FREE</span>
+                    </div>
+                    <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Same-day metro · Returnable crate</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 2: Recipient & Address -->
+              <div class="flex flex-col gap-gutter-md">
+                <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">2. Delivery Details</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Full name</span>
+                    <input type="text" required value="Elena Vance" placeholder="Elena Vance" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                  </label>
+
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Receipt email</span>
+                    <div class="relative flex items-center">
+                      <span class="material-symbols-outlined text-title-md text-dark-outline absolute left-3 pointer-events-none" aria-hidden="true">mail</span>
+                      <input type="email" required value="elena.vance@oakmail.org" placeholder="elena@oakmail.org" inputmode="email" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant pl-10 pr-gutter-md py-2.5 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                    </div>
+                  </label>
+
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Street address</span>
+                    <input type="text" required value="418 Hawthorne Terrace, Apt 3B" placeholder="418 Hawthorne Terrace" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                  </label>
+                </div>
+              </div>
+
+              <!-- Step 3: Payment Method -->
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">3. Payment Details</h3>
+                  <span class="inline-flex items-center gap-gutter-xs font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+                    256-BIT ENCRYPTED
+                  </span>
+                </div>
+
+                <!-- Payment Method Selector -->
+                <div role="tablist" aria-label="Payment method" class="grid grid-cols-3 gap-gutter-sm">
+                  <button type="button" role="tab" aria-selected="true" data-pay-method="card" class="pay-tab py-2.5 px-gutter-sm rounded bg-dark-secondary-container text-dark-on-secondary-container border border-dark-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-lg">Card</span>
+                  </button>
+                  <button type="button" role="tab" aria-selected="false" data-pay-method="apple-pay" class="pay-tab py-2.5 px-gutter-sm rounded bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high">
+                    <span data-design-text-token="label-lg">Apple Pay</span>
+                  </button>
+                  <button type="button" role="tab" aria-selected="false" data-pay-method="bank" class="pay-tab py-2.5 px-gutter-sm rounded bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high">
+                    <span data-design-text-token="label-lg">Bank</span>
+                  </button>
+                </div>
+
+                <!-- Card Fields -->
+                <div id="pay-panel-card" class="grid grid-cols-1 sm:grid-cols-6 gap-gutter-md pt-gutter-xs">
+                  <label class="sm:col-span-6 flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Card number</span>
+                    <div class="relative flex items-center">
+                      <span class="material-symbols-outlined text-title-md text-dark-outline absolute left-3 pointer-events-none" aria-hidden="true">credit_card</span>
+                      <input type="text" inputmode="numeric" value="4532 •••• •••• 8814" placeholder="4532 0192 8411 8814" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant pl-10 pr-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none tabular-nums">
+                    </div>
+                  </label>
+
+                  <label class="sm:col-span-3 flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Expiration</span>
+                    <input type="text" inputmode="numeric" value="09 / 29" placeholder="MM / YY" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none tabular-nums">
+                  </label>
+
+                  <label class="sm:col-span-3 flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Security code</span>
+                    <input type="text" inputmode="numeric" value="418" placeholder="CVC" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none tabular-nums">
+                  </label>
+                </div>
+
+                <!-- Apple Pay Panel -->
+                <div id="pay-panel-apple" class="hidden rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md">
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                    Apple Pay will open a biometric confirmation sheet when you select Complete Order. Zero card numbers stored.
+                  </p>
+                </div>
+
+                <!-- Direct Bank Panel -->
+                <div id="pay-panel-bank" class="hidden rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md">
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                    Instant ACH / SEPA transfer saves 2.4% in card processing fees, which goes directly to our grower climate fund.
+                  </p>
+                </div>
+              </div>
+            </form>
+
+            <!-- Right Column: Live Order Summary -->
+            <aside class="lg:col-span-5 bg-dark-surface-container-low border border-dark-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-md">
+                <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Your Order Basket</h3>
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">REFILLABLE GLASS</span>
+              </div>
+
+              <!-- Basket Items List -->
+              <div id="basket-items" class="flex flex-col gap-gutter-md">
+                <!-- Populated dynamically by JS -->
+              </div>
+
+              <!-- Pricing & Ethical Transparency Breakdown -->
+              <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between text-body-md">
+                  <span class="text-dark-on-surface-variant" data-design-text-token="body-md">Items subtotal</span>
+                  <span id="summary-subtotal" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$50.00</span>
+                </div>
+                <div class="flex items-center justify-between text-body-md">
+                  <span class="text-dark-on-surface-variant" data-design-text-token="body-md">Ethical delivery</span>
+                  <span id="summary-delivery" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$4.50</span>
+                </div>
+                <div class="flex items-center justify-between text-body-md">
+                  <span class="text-dark-primary" data-design-text-token="body-md">Grower farm-gate share (82%)</span>
+                  <span id="summary-grower-share" class="font-mono text-mono-md text-dark-primary tabular-nums">$41.00</span>
+                </div>
+                <div class="flex items-center justify-between border-t border-dark-outline-variant pt-gutter-md mt-gutter-xs">
+                  <span class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Total due</span>
+                  <span id="summary-total" class="font-mono text-headline-md text-accent tabular-nums">$54.50</span>
+                </div>
+              </div>
+
+              <button id="complete-order-btn" type="submit" form="checkout-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary">
+                <span data-design-text-token="label-lg">Complete Order</span>
+              </button>
+
+              <div id="order-confirmation" class="hidden rounded-md bg-dark-secondary-container border border-dark-primary p-gutter-md flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-dark-primary shrink-0" aria-hidden="true">check_circle</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <p class="font-title text-title-md text-dark-on-secondary-container" data-design-text-token="title-md">Order #TE-2026-8419 confirmed</p>
+                  <p class="font-body text-body-md text-dark-on-secondary-container" data-design-text-token="body-md">
+                    Your harvest receipt and batch provenance links have been sent to your email.
+                  </p>
+                </div>
+              </div>
+            </aside>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Service & Support Section -->
+      <section id="customer-service" class="bg-dark-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 lg:py-section flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              Customer Service &amp; Care
+            </h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Real stewards in our cooperative kitchen—never automated bots. Reach us anytime for order edits, jar returns, or dietary guidance.
+            </p>
+          </div>
+
+          <!-- 3 Service Guarantees -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">support_agent</span>
+                <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">24/7 Steward Desk</h3>
+              </header>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Average response under 8 minutes by phone or email at care@terraember.org.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">verified</span>
+                <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Freshness Guarantee</h3>
+              </header>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                If any jar arrives damaged or off-profile, we issue an instant refund or fresh batch replacement.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">recycling</span>
+                <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Free Glass Jar Returns</h3>
+              </header>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Leave empty jars on your doorstep for courier pickup and receive $2.00 credit per bottle.
+              </p>
+            </article>
+          </div>
+
+          <!-- FAQ + Direct Support Form -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- FAQ Accordion -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Common Questions</h3>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <details open class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md">
+                  <summary class="font-title text-title-md text-dark-on-surface cursor-pointer flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="title-md">How can I modify or cancel an online order?</span>
+                    <span class="material-symbols-outlined text-title-md text-dark-outline" aria-hidden="true">expand_more</span>
+                  </summary>
+                  <p class="font-body text-body-md text-dark-on-surface-variant pt-gutter-sm" data-design-text-token="body-md">
+                    Orders can be edited or cancelled free of charge within 4 hours of placement before cold-chain dispatch. Send your order number via the form beside this.
+                  </p>
+                </details>
+
+                <details class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md">
+                  <summary class="font-title text-title-md text-dark-on-surface cursor-pointer flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="title-md">What payment methods are supported?</span>
+                    <span class="material-symbols-outlined text-title-md text-dark-outline" aria-hidden="true">expand_more</span>
+                  </summary>
+                  <p class="font-body text-body-md text-dark-on-surface-variant pt-gutter-sm" data-design-text-token="body-md">
+                    We accept Visa, Mastercard, American Express, Apple Pay, and Direct Bank (ACH/SEPA) with zero hidden surcharges.
+                  </p>
+                </details>
+
+                <details class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md">
+                  <summary class="font-title text-title-md text-dark-on-surface cursor-pointer flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="title-md">How do you verify ethical farm-gate payouts?</span>
+                    <span class="material-symbols-outlined text-title-md text-dark-outline" aria-hidden="true">expand_more</span>
+                  </summary>
+                  <p class="font-body text-body-md text-dark-on-surface-variant pt-gutter-sm" data-design-text-token="body-md">
+                    Every product carries a batch ID linked to our quarterly cooperative ledger, audited independently for living-wage compliance.
+                  </p>
+                </details>
+              </div>
+            </div>
+
+            <!-- Direct Support Message Form -->
+            <form id="support-form" class="lg:col-span-6 bg-dark-surface-container-low border border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Message Customer Service</h3>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Topic</span>
+                  <select class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                    <option>Order &amp; Payment Help</option>
+                    <option>Glass Jar Return Pickup</option>
+                    <option>Allergen &amp; Batch Inquiry</option>
+                    <option>Freshness Replacement</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Order ID (optional)</span>
+                  <input type="text" placeholder="#TE-2026-8419" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">How can we help?</span>
+                <textarea rows="3" required placeholder="Share your question or delivery note..." class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-2.5 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">CARE@TERRAEMBER.ORG · +1 (503) 555-0148</span>
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+                  <span data-design-text-token="label-lg">Message Support</span>
+                </button>
+              </div>
+
+              <div id="support-confirmation" class="hidden rounded-md bg-dark-secondary-container border border-dark-primary p-gutter-md flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">mark_email_read</span>
+                <span class="font-body text-body-md text-dark-on-secondary-container" data-design-text-token="body-md">
+                  Ticket opened. A cooperative steward will reply within 8 minutes.
+                </span>
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-dark-outline-variant bg-dark-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">compost</span>
+          <span class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Terra &amp; Ember Cooperative</span>
+        </div>
+        <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">
+          B-CORP PENDING · 100% PLASTIC-FREE · DIRECT FARM-GATE TRADE
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var basket = [
+        { id: 'olive-oil', name: 'Single-Origin Olive Oil', price: 28.00, unit: '500ml', qty: 1 },
+        { id: 'wildflower-honey', name: 'Raw Wildflower Honey', price: 22.00, unit: '400g', qty: 1 }
+      ];
+      var deliveryCost = 4.50;
+
+      var basketContainer = document.getElementById('basket-items');
+      var headerCount = document.getElementById('header-basket-count');
+      var subtotalEl = document.getElementById('summary-subtotal');
+      var deliveryEl = document.getElementById('summary-delivery');
+      var growerEl = document.getElementById('summary-grower-share');
+      var totalEl = document.getElementById('summary-total');
+
+      function formatMoney(n) {
+        return '$' + n.toFixed(2);
+      }
+
+      function renderBasket() {
+        var totalQty = 0;
+        var subtotal = 0;
+        basketContainer.innerHTML = '';
+
+        if (basket.length === 0) {
+          var empty = document.createElement('p');
+          empty.className = 'font-body text-body-md text-dark-on-surface-variant py-gutter-md';
+          empty.textContent = 'Your basket is empty. Add food items from the catalog above.';
+          basketContainer.appendChild(empty);
+        } else {
+          basket.forEach(function (item) {
+            totalQty += item.qty;
+            subtotal += item.price * item.qty;
+
+            var row = document.createElement('div');
+            row.className = 'flex items-center justify-between gap-gutter-md bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md';
+
+            var info = document.createElement('div');
+            info.className = 'flex flex-col';
+            var title = document.createElement('span');
+            title.className = 'font-title text-title-md text-dark-on-surface';
+            title.textContent = item.name;
+            var meta = document.createElement('span');
+            meta.className = 'font-mono text-label-sm text-dark-on-surface-variant tabular-nums';
+            meta.textContent = item.unit + ' · ' + formatMoney(item.price);
+            info.appendChild(title);
+            info.appendChild(meta);
+
+            var controls = document.createElement('div');
+            controls.className = 'flex items-center gap-gutter-sm';
+
+            var minusBtn = document.createElement('button');
+            minusBtn.type = 'button';
+            minusBtn.setAttribute('aria-label', 'Decrease quantity of ' + item.name);
+            minusBtn.className = 'w-8 h-8 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface flex items-center justify-center hover:bg-dark-surface-container-highest';
+            minusBtn.textContent = '-';
+            minusBtn.addEventListener('click', function () {
+              item.qty -= 1;
+              if (item.qty <= 0) {
+                basket = basket.filter(function (b) { return b.id !== item.id; });
+              }
+              renderBasket();
+            });
+
+            var qtySpan = document.createElement('span');
+            qtySpan.className = 'font-mono text-mono-md text-dark-on-surface w-5 text-center tabular-nums';
+            qtySpan.textContent = String(item.qty);
+
+            var plusBtn = document.createElement('button');
+            plusBtn.type = 'button';
+            plusBtn.setAttribute('aria-label', 'Increase quantity of ' + item.name);
+            plusBtn.className = 'w-8 h-8 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface flex items-center justify-center hover:bg-dark-surface-container-highest';
+            plusBtn.textContent = '+';
+            plusBtn.addEventListener('click', function () {
+              item.qty += 1;
+              renderBasket();
+            });
+
+            controls.appendChild(minusBtn);
+            controls.appendChild(qtySpan);
+            controls.appendChild(plusBtn);
+
+            row.appendChild(info);
+            row.appendChild(controls);
+            basketContainer.appendChild(row);
+          });
+        }
+
+        headerCount.textContent = String(totalQty);
+        subtotalEl.textContent = formatMoney(subtotal);
+        deliveryEl.textContent = deliveryCost === 0 ? 'FREE' : formatMoney(deliveryCost);
+        growerEl.textContent = formatMoney(subtotal * 0.82);
+        totalEl.textContent = formatMoney(subtotal + (basket.length > 0 ? deliveryCost : 0));
+      }
+
+      // Add to basket buttons
+      document.querySelectorAll('.add-to-basket-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-add-id');
+          var name = btn.getAttribute('data-add-name');
+          var price = parseFloat(btn.getAttribute('data-add-price'));
+          var unit = btn.getAttribute('data-add-unit');
+          var existing = basket.find(function (b) { return b.id === id; });
+          if (existing) {
+            existing.qty += 1;
+          } else {
+            basket.push({ id: id, name: name, price: price, unit: unit, qty: 1 });
+          }
+          renderBasket();
+          var label = btn.querySelector('span');
+          var prev = label.textContent;
+          label.textContent = 'Added';
+          setTimeout(function () { label.textContent = prev; }, 900);
+        });
+      });
+
+      // Category filters
+      var filterChips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.product-card');
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var cat = chip.getAttribute('data-filter');
+          filterChips.forEach(function (c) {
+            var active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.className = active
+              ? 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container border border-dark-primary font-label text-label-lg transition-colors duration-state-change ease-state-change'
+              : 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high';
+          });
+          cards.forEach(function (card) {
+            if (cat === 'all' || card.getAttribute('data-category') === cat) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Delivery method switch
+      var deliveryOpts = document.querySelectorAll('.delivery-option');
+      deliveryOpts.forEach(function (opt) {
+        opt.addEventListener('click', function () {
+          deliveryCost = parseFloat(opt.getAttribute('data-delivery-cost'));
+          deliveryOpts.forEach(function (o) {
+            var active = o === opt;
+            o.className = active
+              ? 'delivery-option text-left bg-dark-surface-container-high border border-dark-primary rounded-md p-gutter-md flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change'
+              : 'delivery-option text-left bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high';
+          });
+          renderBasket();
+        });
+      });
+
+      // Payment method tabs
+      var payTabs = document.querySelectorAll('.pay-tab');
+      var panelCard = document.getElementById('pay-panel-card');
+      var panelApple = document.getElementById('pay-panel-apple');
+      var panelBank = document.getElementById('pay-panel-bank');
+      payTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var method = tab.getAttribute('data-pay-method');
+          payTabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'pay-tab py-2.5 px-gutter-md rounded bg-dark-secondary-container text-dark-on-secondary-container border border-dark-primary font-label text-label-lg transition-colors duration-state-change ease-state-change'
+              : 'pay-tab py-2.5 px-gutter-md rounded bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high';
+          });
+          panelCard.classList.toggle('hidden', method !== 'card');
+          panelApple.classList.toggle('hidden', method !== 'apple-pay');
+          panelBank.classList.toggle('hidden', method !== 'bank');
+        });
+      });
+
+      // Checkout submit
+      document.getElementById('checkout-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.getElementById('order-confirmation').classList.remove('hidden');
+      });
+
+      // Support form submit
+      document.getElementById('support-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.getElementById('support-confirmation').classList.remove('hidden');
+      });
+
+      renderBasket();
+    })();
+  </script>
+
+
+</body></html>

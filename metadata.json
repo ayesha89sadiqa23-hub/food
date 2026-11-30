@@ -1,0 +1,6 @@
+{
+  "name": "Terra & Ember — Ethical Food Collective",
+  "description": "Small-batch olive oils, heirloom grains, and fair-trade cacao sourced directly from grower cooperatives in refillable glass with transparent farm-gate pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
